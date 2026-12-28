@@ -1,0 +1,300 @@
+{
+ "updated": "2026-12-28 17:26 갱신",
+ "rewards": [
+  {
+   "id": "r1",
+   "title": "[00시] SKT T로밍",
+   "amt": 12,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://ofw.adison.co/u/naverpay/ads/1284617"
+  },
+  {
+   "id": "r2",
+   "title": "[08시] 모두투어",
+   "amt": 12,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://ofw.adison.co/u/naverpay/ads/1287751"
+  },
+  {
+   "id": "r3",
+   "title": "[10시] 즉시적립 혜택",
+   "amt": 1,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://ofw.adison.co/u/naverpay/ads/67823"
+  },
+  {
+   "id": "r4",
+   "title": "[14시] 매일 브랜드 뽑기",
+   "amt": 10,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://campaign2.naver.com/npay/branddraw/?from=pointtab"
+  },
+  {
+   "id": "r5",
+   "title": "[17시] 파파존스",
+   "amt": 12,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://ofw.adison.co/u/naverpay/ads/1274912"
+  },
+  {
+   "id": "r6",
+   "title": "[수시] 연금 혜택 확인 (주간)",
+   "amt": 20,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://ofw.adison.co/u/naverpay/ads/730013"
+  },
+  {
+   "id": "r7",
+   "title": "[수시] 연금 혜택 확인",
+   "amt": 20,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://insurance.pay.naver.com/?inflow=point_category"
+  },
+  {
+   "id": "r8",
+   "title": "[수시] 한화손보 캐롯 자동차보험",
+   "amt": 15,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026122801_2612_1615"
+  },
+  {
+   "id": "r9",
+   "title": "[수시] 마이카 최대 12원",
+   "amt": 12,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://mycar.naver.com/?from=infoPush"
+  },
+  {
+   "id": "r10",
+   "title": "[수시] 결제홈 15초 (월5회)",
+   "amt": 10,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://new-m.pay.naver.com/historybenefit/home"
+  },
+  {
+   "id": "r11",
+   "title": "[수시] Npay 홈",
+   "amt": 3,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://home.pay.naver.com/?from=main_pay_icon"
+  },
+  {
+   "id": "r12",
+   "title": "[수시] 우리",
+   "amt": 2,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_20261208_2612_1520"
+  },
+  {
+   "id": "r13",
+   "title": "[수시] 쇼핑라이브",
+   "amt": 1,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
+  },
+  {
+   "id": "r14",
+   "title": "[수시] 덴프스",
+   "amt": 1,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://ofw.adison.co/u/naverpay/ads/1155883"
+  },
+  {
+   "id": "r15",
+   "title": "[수시] 진주햄",
+   "amt": 1,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://ofw.adison.co/u/naverpay/ads/1002667"
+  },
+  {
+   "id": "r16",
+   "title": "[수시] Npay 혜택",
+   "amt": 1,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261228"
+  },
+  {
+   "id": "r17",
+   "title": "[수시] Npay 우리카드",
+   "amt": 1,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_wooricard_261228"
+  },
+  {
+   "id": "r18",
+   "title": "[수시] Npay 해외QR결제 중국",
+   "amt": 1,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_global_china_261228"
+  }
+ ],
+ "quiz": [
+  {
+   "id": "q1",
+   "app": "캐시닥 · 타임스프레드 · 지니어트",
+   "quiz": "리비힐 엑소좀 앰플 전상품 추가할인 쿠폰",
+   "answer": "1 / 홈케어 / 고영양",
+   "factor": 0.7
+  },
+  {
+   "id": "q2",
+   "app": "캐시닥 · 타임스프레드 · 지니어트",
+   "quiz": "타임스프레드 최애 연예인 캘린더 구독",
+   "answer": "구독 / 캘린더 / 구독하기 / 구독캘린더",
+   "factor": 0.7
+  },
+  {
+   "id": "q3",
+   "app": "캐시닥 · 타임스프레드 · 지니어트",
+   "quiz": "타임스프레드 최애 연예인 일정 구독",
+   "answer": "구독 / 캘린더 / 구독하기 / 개별일정",
+   "factor": 0.7
+  },
+  {
+   "id": "q4",
+   "app": "캐시닥 · 타임스프레드 · 지니어트",
+   "quiz": "타임스프레드 최애 연예인 일정 구독캘린더 한번에 보자",
+   "answer": "구독 / 캘린더 / 연예인 / 구독하기",
+   "factor": 0.7
+  },
+  {
+   "id": "q5",
+   "app": "캐시닥 · 타임스프레드 · 지니어트",
+   "quiz": "페르니 메디테이션 향기로운 탈모케어",
+   "answer": "독일산 / 녹나무잎 / 하수오뿌리 / 유해성분무첨가",
+   "factor": 0.7
+  },
+  {
+   "id": "q6",
+   "app": "캐시닥 · 타임스프레드 · 지니어트",
+   "quiz": "일상미당 콩쑥개떡 우리가족 최애 간식",
+   "answer": "송편 / 국내산 / 해풍쑥 / 해썹인증",
+   "factor": 0.7
+  },
+  {
+   "id": "q7",
+   "app": "캐시닥 · 타임스프레드 · 지니어트",
+   "quiz": "소휘 샐러드 구미 가성비식단 샐러드 한그릇 값으로",
+   "answer": "400 / 간식 / 야채 / 상큼쫀득",
+   "factor": 0.7
+  },
+  {
+   "id": "q8",
+   "app": "캐시닥 · 타임스프레드 · 지니어트",
+   "quiz": "멕시카나 치필링 반마리 증정",
+   "answer": "멕시카나",
+   "factor": 0.7
+  },
+  {
+   "id": "q9",
+   "app": "OK캐쉬백 오퀴즈",
+   "quiz": "오전 11시 나비엔매직 최대혜택가 나비엔매직BEST제품",
+   "answer": "말",
+   "factor": 1.0
+  },
+  {
+   "id": "q10",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "3개월+3개월 종합비타민 기간한정 초특가!",
+   "answer": "14940",
+   "factor": 0.7
+  },
+  {
+   "id": "q11",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "일양약품 바나바리프 선착순 한정 특가",
+   "answer": "1000",
+   "factor": 0.7
+  },
+  {
+   "id": "q12",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "원씽 유기농 호호바 오일",
+   "answer": "영양",
+   "factor": 0.7
+  },
+  {
+   "id": "q13",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "멜라듀스 기미크림",
+   "answer": "장벽",
+   "factor": 0.7
+  }
+ ],
+ "public": [
+  {
+   "id": "p1",
+   "title": "연안상식 퀴즈 이벤트 (해양수산부 연안포털)",
+   "prize": "모바일 기프티콘 5,000원권 100명 추첨",
+   "due": "12/28 오늘 마감",
+   "url": "https://coast.mof.go.kr/coastScene/event/quiz.do"
+  },
+  {
+   "id": "p2",
+   "title": "2026 EBS 고객만족도 설문조사",
+   "prize": "네이버페이 포인트 쿠폰 5,000원 400명 추첨",
+   "due": "12/28 오늘 마감",
+   "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556"
+  },
+  {
+   "id": "p3",
+   "title": "2027 금천하모니축제 발전방안 수립을 위한 설문조사 (서울특별시 금천구청)",
+   "prize": "5천원 상당 커피쿠폰 100명 추첨",
+   "due": "12/28 오늘 마감",
+   "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&bbsNo=4&nttNo=272283"
+  },
+  {
+   "id": "p4",
+   "title": "핫둘핫둘서울 생활체육포털 만족도조사 이벤트 (서울특별시)",
+   "prize": "모바일 커피 쿠폰 50명",
+   "due": "12/28 오늘 마감",
+   "url": "https://sports.seoul.go.kr/main/board/1/8419/board_view.do"
+  },
+  {
+   "id": "p5",
+   "title": "'2026년 부천시를 빛낸 탄소중립 뉴스' 시민투표",
+   "prize": "작은 에코백 100명 추첨",
+   "due": "12/28 오늘 마감",
+   "url": "https://form.naver.com/response/21n108KCN4j"
+  },
+  {
+   "id": "p6",
+   "title": "2027년 부산연안활동 대상지 선정 투표 (해양수산부 (국민생각함))",
+   "prize": "금액 미공개 기프티콘 10명 추첨",
+   "due": "12/29 마감",
+   "url": "https://www.epeople.go.kr/api/thk/vote/selectVoteDetail.npaid?ideaRegNo=1AE-2612-0000438"
+  },
+  {
+   "id": "p7",
+   "title": "수원iTV 2026년 만족도 설문조사 (수원시)",
+   "prize": "네이버페이 상품권 120명",
+   "due": "12/29 마감",
+   "url": "https://www.suwon.go.kr:22834/mpropose/srvy/view.do?srvySn=2612080013&key=2305050012&pageIndex=1&orderBy=regYmd+desc"
+  },
+  {
+   "id": "p8",
+   "title": "국가해양환경 온라인 교육센터 이용만족도 및 교육과정 설문조사 (해양환경공단)",
+   "prize": "커피 쿠폰 90명·우수 의견 케이크 쿠폰 10명 추첨",
+   "due": "12/29 마감",
+   "url": "https://form.naver.com/response/AfJ4VwFUBhq"
+  }
+ ]
+}

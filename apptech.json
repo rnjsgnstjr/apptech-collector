@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 08:02 갱신",
+ "updated": "2026-12-29 13:27 갱신",
  "rewards": [
   {
    "id": "r1",
@@ -231,38 +231,38 @@
   },
   {
    "id": "p4",
+   "title": "웹진 2026년 12월 '마음을 잇다' 발행 기념 퀴즈 이벤트 (국민통합위원회)",
+   "prize": "네이버 포인트 1만원 교환권 50명, 편의점 모바일 5천원 상품권 100명",
+   "due": "12/30 마감",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform"
+  },
+  {
+   "id": "p5",
+   "title": "FC 온라인 이용 경험 및 개선 의견 설문조사 (넥슨)",
+   "prize": "설문 응답자 전원 [설문보상] SPT 9강 획득 찬스! 스페셜 상자 1개 등",
+   "due": "12/30 마감",
+   "url": "https://m.fconline.nexon.com/news/notice/view?n4ArticleSN=6450"
+  },
+  {
+   "id": "p6",
    "title": "월간 서울의회 12월호 가로세로 낱말 퀴즈 (서울특별시의회)",
    "prize": "투썸플레이스 디저트+아메리카노 10명 추첨",
    "due": "12/30 마감",
    "url": "https://webzine.smc.seoul.kr/2026/12/event.html"
   },
   {
-   "id": "p5",
+   "id": "p7",
    "title": "모두의 AI 국민체험단 칭찬왕 (과학기술정보통신부)",
    "prize": "건당 3만 원 상품권, 컨소시엄별 50건 총 150건 선정",
    "due": "12/30 마감",
    "url": "https://ai4all.go.kr/page/press/experience/praise"
   },
   {
-   "id": "p6",
+   "id": "p8",
    "title": "LG유플러스 Simple. Lab 12월 이달의 주제: 2027년, 유플러스에 바라는 통신 생활은?",
    "prize": "예스24 크레마 팔레트 2명, 리드볼트 오딧 플립 캐리어 40cm 2명, 네이버페이 1만원권 50명",
    "due": "12/31 마감",
    "url": "https://news.lguplus.com/23536"
-  },
-  {
-   "id": "p7",
-   "title": "2026 서울시자살예방센터 10대 뉴스 올해의 사업 투표",
-   "prize": "5,000원 상당 기프티콘, 100명 추첨",
-   "due": "12/31 마감",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfIR2Hm-96_bVvwb2W-jGJmISWN6AexELEpkPXLco07bxhaMw/viewform"
-  },
-  {
-   "id": "p8",
-   "title": "TS매거진 2026년 하반기 만족도 조사 (한국교통안전공단)",
-   "prize": "커피 교환권 50명 추첨",
-   "due": "12/31 마감",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform"
   }
  ]
 }

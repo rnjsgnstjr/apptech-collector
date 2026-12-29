@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:27 갱신",
+ "updated": "2026-12-30 08:07 갱신",
  "rewards": [
   {
    "id": "r1",
@@ -43,6 +43,14 @@
   },
   {
    "id": "r6",
+   "title": "[수시] 버드앱 최초 접속",
+   "amt": 400,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://ofw.adison.co/u/naverpay/ads/1318641"
+  },
+  {
+   "id": "r7",
    "title": "[수시] 연금 혜택 확인 (주간)",
    "amt": 20,
    "unit": "원",
@@ -50,7 +58,7 @@
    "url": "https://ofw.adison.co/u/naverpay/ads/730013"
   },
   {
-   "id": "r7",
+   "id": "r8",
    "title": "[수시] 연금 혜택 확인",
    "amt": 20,
    "unit": "원",
@@ -58,7 +66,15 @@
    "url": "https://insurance.pay.naver.com/?inflow=point_category"
   },
   {
-   "id": "r8",
+   "id": "r9",
+   "title": "[수시] LG생활건강 건강기능식품몰",
+   "amt": 15,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026123001_2612_1035"
+  },
+  {
+   "id": "r10",
    "title": "[수시] 마이카 최대 12원",
    "amt": 12,
    "unit": "원",
@@ -66,7 +82,7 @@
    "url": "https://mycar.naver.com/?from=infoPush"
   },
   {
-   "id": "r9",
+   "id": "r11",
    "title": "[수시] 결제홈 15초 (월5회)",
    "amt": 10,
    "unit": "원",
@@ -74,7 +90,7 @@
    "url": "https://new-m.pay.naver.com/historybenefit/home"
   },
   {
-   "id": "r10",
+   "id": "r12",
    "title": "[수시] Npay 홈",
    "amt": 3,
    "unit": "원",
@@ -82,7 +98,7 @@
    "url": "https://home.pay.naver.com/?from=main_pay_icon"
   },
   {
-   "id": "r11",
+   "id": "r13",
    "title": "[수시] 쇼핑라이브",
    "amt": 1,
    "unit": "원",
@@ -90,28 +106,20 @@
    "url": "https://external-token.pay.naver.com/entry/pincrux?gd=ab8e18ef4ebebeddc0b3152ce9c9006e14fc05242e3fc9ce32246ea6a9543074"
   },
   {
-   "id": "r12",
+   "id": "r14",
    "title": "[수시] Npay 혜택",
    "amt": 1,
    "unit": "원",
    "source": "npaycoin",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261229"
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261230"
   },
   {
-   "id": "r13",
-   "title": "[수시] 제거죠스",
+   "id": "r15",
+   "title": "[수시] Npay 보험 상담",
    "amt": 1,
    "unit": "원",
    "source": "npaycoin",
-   "url": "https://ofw.adison.co/u/naverpay/ads/1313814"
-  },
-  {
-   "id": "r14",
-   "title": "[수시] 뉴트리원",
-   "amt": 1,
-   "unit": "원",
-   "source": "npaycoin",
-   "url": "https://ofw.adison.co/u/naverpay/ads/1044636"
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_advice_261230"
   }
  ],
  "quiz": [
@@ -174,95 +182,95 @@
   {
    "id": "q9",
    "app": "OK캐쉬백 오퀴즈",
-   "quiz": "오전 11시 나비엔매직 최대혜택가 나비엔매직BEST제품",
-   "answer": "말",
+   "quiz": "오후 9시 어바웃톤 직잭 라이브 라이브 특가 보러가기",
+   "answer": "스킨",
    "factor": 1.0
   },
   {
    "id": "q10",
    "app": "캐시워크 돈버는퀴즈",
-   "quiz": "콜게이트 고불소 치약 불소 함량",
-   "answer": "1450",
+   "quiz": "유한메디카 마그네슘",
+   "answer": "13500",
    "factor": 0.7
   },
   {
    "id": "q11",
    "app": "캐시워크 돈버는퀴즈",
-   "quiz": "키움증권 중개형ISA 혜자 이벤트",
-   "answer": "15000",
+   "quiz": "앱스토리몰 픽스 무선 전동 에어펌프",
+   "answer": "7800 / 시거잭 / 원터치 / 점검비용 / 하이브리드",
    "factor": 0.7
   },
   {
    "id": "q12",
    "app": "캐시워크 돈버는퀴즈",
-   "quiz": "3개월+3개월 종합비타민 기간한정 초특가!",
-   "answer": "14940",
+   "quiz": "식품의약품안전처 깨끗하고 안심되는 음식점의 표시를 찾아라",
+   "answer": "다섯개 / 식품안심업소",
    "factor": 0.7
   },
   {
    "id": "q13",
    "app": "캐시워크 돈버는퀴즈",
-   "quiz": "일양약품 바나바리프 선착순 한정 특가",
-   "answer": "1000",
+   "quiz": "중소벤처기업부 2027년 예산안 핵심만 쏙",
+   "answer": "점프업 / 피지컬 / 모두의창업 / 건강돌봄지원",
    "factor": 0.7
   }
  ],
  "public": [
   {
    "id": "p1",
-   "title": "2027년 부산연안활동 대상지 선정 투표 (해양수산부 (국민생각함))",
-   "prize": "금액 미공개 기프티콘 10명 추첨",
-   "due": "12/29 오늘 마감",
-   "url": "https://www.epeople.go.kr/api/thk/vote/selectVoteDetail.npaid?ideaRegNo=1AE-2612-0000438"
-  },
-  {
-   "id": "p2",
-   "title": "수원iTV 2026년 만족도 설문조사 (수원시)",
-   "prize": "네이버페이 상품권 120명",
-   "due": "12/29 오늘 마감",
-   "url": "https://www.suwon.go.kr:22834/mpropose/srvy/view.do?srvySn=2612080013&key=2305050012&pageIndex=1&orderBy=regYmd+desc"
-  },
-  {
-   "id": "p3",
-   "title": "국가해양환경 온라인 교육센터 이용만족도 및 교육과정 설문조사 (해양환경공단)",
-   "prize": "커피 쿠폰 90명·우수 의견 케이크 쿠폰 10명 추첨",
-   "due": "12/29 오늘 마감",
-   "url": "https://form.naver.com/response/AfJ4VwFUBhq"
-  },
-  {
-   "id": "p4",
    "title": "웹진 2026년 12월 '마음을 잇다' 발행 기념 퀴즈 이벤트 (국민통합위원회)",
    "prize": "네이버 포인트 1만원 교환권 50명, 편의점 모바일 5천원 상품권 100명",
-   "due": "12/30 마감",
+   "due": "12/30 오늘 마감",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform"
   },
   {
-   "id": "p5",
+   "id": "p2",
    "title": "FC 온라인 이용 경험 및 개선 의견 설문조사 (넥슨)",
    "prize": "설문 응답자 전원 [설문보상] SPT 9강 획득 찬스! 스페셜 상자 1개 등",
-   "due": "12/30 마감",
+   "due": "12/30 오늘 마감",
    "url": "https://m.fconline.nexon.com/news/notice/view?n4ArticleSN=6450"
   },
   {
-   "id": "p6",
+   "id": "p3",
    "title": "월간 서울의회 12월호 가로세로 낱말 퀴즈 (서울특별시의회)",
    "prize": "투썸플레이스 디저트+아메리카노 10명 추첨",
-   "due": "12/30 마감",
+   "due": "12/30 오늘 마감",
    "url": "https://webzine.smc.seoul.kr/2026/12/event.html"
   },
   {
-   "id": "p7",
+   "id": "p4",
    "title": "모두의 AI 국민체험단 칭찬왕 (과학기술정보통신부)",
    "prize": "건당 3만 원 상품권, 컨소시엄별 50건 총 150건 선정",
-   "due": "12/30 마감",
+   "due": "12/30 오늘 마감",
    "url": "https://ai4all.go.kr/page/press/experience/praise"
   },
   {
-   "id": "p8",
+   "id": "p5",
    "title": "LG유플러스 Simple. Lab 12월 이달의 주제: 2027년, 유플러스에 바라는 통신 생활은?",
    "prize": "예스24 크레마 팔레트 2명, 리드볼트 오딧 플립 캐리어 40cm 2명, 네이버페이 1만원권 50명",
    "due": "12/31 마감",
    "url": "https://news.lguplus.com/23536"
+  },
+  {
+   "id": "p6",
+   "title": "2026 서울시자살예방센터 10대 뉴스 올해의 사업 투표",
+   "prize": "5,000원 상당 기프티콘, 100명 추첨",
+   "due": "12/31 마감",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfIR2Hm-96_bVvwb2W-jGJmISWN6AexELEpkPXLco07bxhaMw/viewform"
+  },
+  {
+   "id": "p7",
+   "title": "TS매거진 2026년 하반기 만족도 조사 (한국교통안전공단)",
+   "prize": "커피 교환권 50명 추첨",
+   "due": "12/31 마감",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform"
+  },
+  {
+   "id": "p8",
+   "title": "광명시 공공자전거(광명이) 이용실태 및 시민 만족도 조사",
+   "prize": "모바일 커피 쿠폰 50명 추첨",
+   "due": "12/31 마감",
+   "url": "https://form.naver.com/response/CYkx3TaltTQ"
   }
  ]
 }

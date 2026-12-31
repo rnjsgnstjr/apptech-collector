@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 12:04 갱신",
+ "updated": "2026-12-31 12:09 갱신",
  "rewards": [
   {
    "id": "r1",
@@ -43,14 +43,6 @@
   },
   {
    "id": "r6",
-   "title": "[수시] 버드앱 최초 접속",
-   "amt": 400,
-   "unit": "원",
-   "source": "npaycoin",
-   "url": "https://ofw.adison.co/u/naverpay/ads/1318641"
-  },
-  {
-   "id": "r7",
    "title": "[수시] 연금 혜택 확인 (주간)",
    "amt": 20,
    "unit": "원",
@@ -58,7 +50,7 @@
    "url": "https://ofw.adison.co/u/naverpay/ads/730013"
   },
   {
-   "id": "r8",
+   "id": "r7",
    "title": "[수시] 연금 혜택 확인",
    "amt": 20,
    "unit": "원",
@@ -66,15 +58,15 @@
    "url": "https://insurance.pay.naver.com/?inflow=point_category"
   },
   {
-   "id": "r9",
-   "title": "[수시] LG생활건강 건강기능식품몰",
+   "id": "r8",
+   "title": "[수시] 이케아 코리아",
    "amt": 15,
    "unit": "원",
    "source": "npaycoin",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026123001_2612_1035"
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026123101_2701_1213"
   },
   {
-   "id": "r10",
+   "id": "r9",
    "title": "[수시] 마이카 최대 12원",
    "amt": 12,
    "unit": "원",
@@ -82,12 +74,20 @@
    "url": "https://mycar.naver.com/?from=infoPush"
   },
   {
-   "id": "r11",
+   "id": "r10",
    "title": "[수시] 결제홈 15초 (월5회)",
    "amt": 10,
    "unit": "원",
    "source": "npaycoin",
    "url": "https://new-m.pay.naver.com/historybenefit/home"
+  },
+  {
+   "id": "r11",
+   "title": "[수시] Npay 우리체크카드",
+   "amt": 5,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=cr_2026120706_2612_1231"
   },
   {
    "id": "r12",
@@ -111,15 +111,23 @@
    "amt": 1,
    "unit": "원",
    "source": "npaycoin",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261230"
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_benefit_261231"
   },
   {
    "id": "r15",
-   "title": "[수시] Npay 보험 상담",
+   "title": "[수시] Npay 주택화재보험",
    "amt": 1,
    "unit": "원",
    "source": "npaycoin",
-   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_advice_261230"
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_homefire_261231"
+  },
+  {
+   "id": "r16",
+   "title": "[수시] Npay 머니카드 Y",
+   "amt": 1,
+   "unit": "원",
+   "source": "npaycoin",
+   "url": "https://campaign2.naver.com/npay/v2/click-point/?eventId=pointdraw_moneycardY_261231"
   }
  ],
  "quiz": [
@@ -189,88 +197,88 @@
   {
    "id": "q10",
    "app": "캐시워크 돈버는퀴즈",
-   "quiz": "유한메디카 마그네슘",
-   "answer": "13500",
-   "factor": 0.7
-  },
-  {
-   "id": "q11",
-   "app": "캐시워크 돈버는퀴즈",
    "quiz": "앱스토리몰 픽스 무선 전동 에어펌프",
    "answer": "7800 / 시거잭 / 원터치 / 점검비용 / 하이브리드",
    "factor": 0.7
   },
   {
-   "id": "q12",
+   "id": "q11",
    "app": "캐시워크 돈버는퀴즈",
    "quiz": "식품의약품안전처 깨끗하고 안심되는 음식점의 표시를 찾아라",
    "answer": "다섯개 / 식품안심업소",
    "factor": 0.7
   },
   {
-   "id": "q13",
+   "id": "q12",
    "app": "캐시워크 돈버는퀴즈",
    "quiz": "중소벤처기업부 2027년 예산안 핵심만 쏙",
    "answer": "점프업 / 피지컬 / 모두의창업 / 건강돌봄지원",
+   "factor": 0.7
+  },
+  {
+   "id": "q13",
+   "app": "캐시워크 돈버는퀴즈",
+   "quiz": "픽스 3in1 마그네틱 고속 무선 충전 거치대",
+   "answer": "15 / 폴더블 / 케이스 / 맥세이프 / 독립회로",
    "factor": 0.7
   }
  ],
  "public": [
   {
    "id": "p1",
-   "title": "웹진 2026년 12월 '마음을 잇다' 발행 기념 퀴즈 이벤트 (국민통합위원회)",
-   "prize": "네이버 포인트 1만원 교환권 50명, 편의점 모바일 5천원 상품권 100명",
-   "due": "12/30 오늘 마감",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEg4RdhZgzM_33MEqchv_gh-kfqlKKx2iOf6nU-JudKYZkpA/viewform"
-  },
-  {
-   "id": "p2",
-   "title": "FC 온라인 이용 경험 및 개선 의견 설문조사 (넥슨)",
-   "prize": "설문 응답자 전원 [설문보상] SPT 9강 획득 찬스! 스페셜 상자 1개 등",
-   "due": "12/30 오늘 마감",
-   "url": "https://m.fconline.nexon.com/news/notice/view?n4ArticleSN=6450"
-  },
-  {
-   "id": "p3",
-   "title": "월간 서울의회 12월호 가로세로 낱말 퀴즈 (서울특별시의회)",
-   "prize": "투썸플레이스 디저트+아메리카노 10명 추첨",
-   "due": "12/30 오늘 마감",
-   "url": "https://webzine.smc.seoul.kr/2026/12/event.html"
-  },
-  {
-   "id": "p4",
-   "title": "모두의 AI 국민체험단 칭찬왕 (과학기술정보통신부)",
-   "prize": "건당 3만 원 상품권, 컨소시엄별 50건 총 150건 선정",
-   "due": "12/30 오늘 마감",
-   "url": "https://ai4all.go.kr/page/press/experience/praise"
-  },
-  {
-   "id": "p5",
    "title": "LG유플러스 Simple. Lab 12월 이달의 주제: 2027년, 유플러스에 바라는 통신 생활은?",
    "prize": "예스24 크레마 팔레트 2명, 리드볼트 오딧 플립 캐리어 40cm 2명, 네이버페이 1만원권 50명",
-   "due": "12/31 마감",
+   "due": "12/31 오늘 마감",
    "url": "https://news.lguplus.com/23536"
   },
   {
-   "id": "p6",
+   "id": "p2",
    "title": "2026 서울시자살예방센터 10대 뉴스 올해의 사업 투표",
    "prize": "5,000원 상당 기프티콘, 100명 추첨",
-   "due": "12/31 마감",
+   "due": "12/31 오늘 마감",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfIR2Hm-96_bVvwb2W-jGJmISWN6AexELEpkPXLco07bxhaMw/viewform"
   },
   {
-   "id": "p7",
+   "id": "p3",
    "title": "TS매거진 2026년 하반기 만족도 조사 (한국교통안전공단)",
    "prize": "커피 교환권 50명 추첨",
-   "due": "12/31 마감",
+   "due": "12/31 오늘 마감",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform"
   },
   {
-   "id": "p8",
+   "id": "p4",
    "title": "광명시 공공자전거(광명이) 이용실태 및 시민 만족도 조사",
    "prize": "모바일 커피 쿠폰 50명 추첨",
-   "due": "12/31 마감",
+   "due": "12/31 오늘 마감",
    "url": "https://form.naver.com/response/CYkx3TaltTQ"
+  },
+  {
+   "id": "p5",
+   "title": "오후가 되면 떠오르는 버터링&사브레 사연공모 이벤트 (해태제과)",
+   "prize": "사브레 252g 10명·버터링 194g 10명 매달 추첨",
+   "due": "12/31 오늘 마감",
+   "url": "https://form.naver.com/response/3ZsjIwArV5r"
+  },
+  {
+   "id": "p6",
+   "title": "2026년 베스트 서비스 국민투표 (한국철도공사(코레일))",
+   "prize": "아메리카노 기프티콘 500명 추첨 (코레일+ 앱·홈페이지 투표)",
+   "due": "12/31 오늘 마감",
+   "url": "https://info.korail.com/info/selectBbsNttView.do?key=911&bbsNo=199&nttNo=27715"
+  },
+  {
+   "id": "p7",
+   "title": "2027년 올해의 자연유산 선정 투표 (국가유산청 (국민생각함))",
+   "prize": "1만원 상당 모바일 상품권 30명 추첨",
+   "due": "12/31 오늘 마감",
+   "url": "https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2612-0000802"
+  },
+  {
+   "id": "p8",
+   "title": "2026년 외교부 공공데이터 대국민 수요조사",
+   "prize": "모바일 기프티콘 1만원 50명 추첨",
+   "due": "12/31 오늘 마감",
+   "url": "https://www.epeople.go.kr/nep/thk/qstnr/selectQstnrThinkBoxDetailPage.npaid?ideaRegNo=1AE-2611-0001273"
   }
  ]
 }
